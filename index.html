@@ -1,0 +1,260 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carl's Cleaning Services - Professional Cleaning in Athi River</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Base Styles */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; line-height: 1.6; color: #333; background: #fff; }
+        .container { width: 90%; max-width: 1200px; margin: 0 auto; }
+        .section-title { text-align: center; margin-bottom: 3rem; }
+        .section-title h2 { font-size: 2.2rem; color: #2c3e50; }
+
+        /* Header */
+        header { background: #fff; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 1rem 0; position: sticky; top: 0; z-index: 100; }
+        .header-container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: 700; color: #2ecc71; }
+        .logo span { color: #3498db; }
+        nav ul { display: flex; list-style: none; }
+        nav ul li a { text-decoration: none; color: #333; padding: 0.5rem 1rem; font-weight: 500; }
+        .whatsapp-btn { background: #25D366; color: white; padding: 0.7rem 1.5rem; border-radius: 50px; text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; }
+        .whatsapp-btn i { margin-right: 8px; }
+
+        /* Limited Time Offer Bar */
+        .offer-bar { background: #ff8c42; color: white; padding: 0.7rem 0; text-align: center; font-weight: 600; }
+        .offer-bar a { color: white; text-decoration: underline; font-weight: 700; }
+
+        /* Hero Section */
+        .hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('YOUR_HERO_PHOTO_URL') no-repeat center center/cover; padding: 8rem 0; text-align: center; color: white; }
+        .hero h1 { font-size: 2.8rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; margin-bottom: 2rem; max-width: 700px; margin-left: auto; margin-right: auto; }
+        .btn { display: inline-block; padding: 1rem 2rem; background: #ff8c42; color: white; text-decoration: none; border-radius: 5px; font-weight: 600; font-size: 1.1rem; margin: 0 10px; }
+        .btn-outline { background: transparent; border: 2px solid #fff; color: #fff; }
+
+        /* Trust Bar */
+        .trust-bar { padding: 2rem 0; background: #f4f8fc; text-align: center; }
+        .trust-items { display: flex; justify-content: space-around; flex-wrap: wrap; }
+        .trust-item { margin: 1rem; }
+        .trust-item i { color: #3498db; font-size: 2rem; margin-bottom: 0.5rem; }
+        .trust-item p { font-weight: 500; }
+
+        /* Services Section */
+        .services { padding: 5rem 0; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+        .service-card { background: #f9f9f9; padding: 2rem; border-radius: 10px; text-align: center; box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: transform 0.3s ease; }
+        .service-card:hover { transform: translateY(-5px); }
+        .service-icon { font-size: 2.5rem; color: #3498db; margin-bottom: 1rem; }
+        .service-card h3 { margin-bottom: 0.5rem; }
+        .quote-btn { display: block; margin-top: 1.5rem; padding: 0.8rem 1.5rem; background: transparent; color: #2ecc71; border: 2px solid #2ecc71; border-radius: 5px; text-decoration: none; font-weight: 600; transition: all 0.3s ease; text-align: center; }
+        .quote-btn:hover { background: #2ecc71; color: white; }
+
+        /* How it Works */
+        .how-it-works { background: #fff; padding: 5rem 0; text-align: center; }
+        .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; }
+        .step { padding: 1.5rem; }
+        .step-number { background: #3498db; color: white; width: 50px; height: 50px; line-height: 50px; border-radius: 50%; margin: 0 auto 1rem; font-weight: bold; }
+
+        /* Testimonials */
+        .testimonials { background: #f9f9f9; padding: 5rem 0; text-align: center; }
+        .testimonial-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 3rem; }
+        .testimonial-card { background: #fff; padding: 2rem; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+        .stars { color: #FFD700; margin-bottom: 1rem; font-size: 1.2rem; }
+        .testimonial-card p { font-style: italic; margin-bottom: 1.5rem; }
+        .client { font-weight: bold; color: #3498db; }
+
+        /* Lead Magnet CTA */
+        .lead-magnet { padding: 4rem 0; text-align: center; background: #2c3e50; color: white; }
+        .lead-magnet .btn { background: #2ecc71; border: none; }
+
+        /* Footer */
+        footer { background: #2c3e50; color: #ecf0f1; padding: 3rem 0; text-align: center; }
+        .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; text-align: left; }
+        .footer-contact a { color: #ecf0f1; display: block; margin-bottom: 0.5rem; text-decoration: none; }
+        .footer-contact a:hover { color: #3498db; }
+        .copyright { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #555; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-container, .trust-items { flex-direction: column; }
+            nav ul { margin-top: 1rem; }
+            .hero h1 { font-size: 2rem; }
+            .hero p { font-size: 1rem; }
+            .btn { display: block; margin: 10px auto; width: 80%; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Limited Time Offer Bar -->
+    <div class="offer-bar">
+        <div class="container">
+            <p>🎉 <strong>Limited Time Offer for Greatwall Residents:</strong> Get 15% OFF Your First Deep Clean! <a href="https://wa.me/254732775092?text=Hi!%20I%20saw%20the%2015%25%20offer.%20I'd%20like%20to%20book." target="_blank">Book Now</a></p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo"><span>Carl's</span> Cleaning</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="https://wa.me/254732775092?text=Hi!%20I%20saw%20your%20website%20and%20need%20a%20cleaning%20service." class="whatsapp-btn" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>Professional Cleaning Services for Athi River</h1>
+            <p>We handle the cleaning, so you can enjoy your time. Trusted, reliable, and affordable for homes and offices in Greatwall Gardens and beyond.</p>
+            <a href="https://wa.me/254732775092?text=Hi!%20I%20would%20like%20a%20quote%20for%20cleaning." class="btn" target="_blank">🔍 Get Your Instant Quote NOW</a>
+            <a href="#services" class="btn btn-outline">View Our Services</a>
+        </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+        <div class="container trust-items">
+            <div class="trust-item"><i class="fas fa-shield-alt"></i><p>Fully Insured</p></div>
+            <div class="trust-item"><i class="fas fa-user-check"></i><p>Vetted Professionals</p></div>
+            <div class="trust-item"><i class="fas fa-leaf"></i><p>Eco-Friendly Options</p></div>
+            <div class="trust-item"><i class="fas fa-thumbs-up"></i><p>Satisfaction Guarantee</p></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Premium Services</h2>
+                <p>Tailored solutions for a spotless space. Get your personalized quote today.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-home"></i></div>
+                    <h3>Home Cleaning</h3>
+                    <p>Comprehensive standard and deep cleaning solutions for your apartment or house. Enjoy a fresh, healthy living environment.</p>
+                    <a href="https://wa.me/254732775092?text=Hi!%20I'm%20interested%20in%20a%20FREE%20QUOTE%20for%20Home%20Cleaning." class="quote-btn" target="_blank">Get a Free Quote</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-building"></i></div>
+                    <h3>Office Cleaning</h3>
+                    <p>Customized plans to keep your workspace pristine, professional, and productive. First impressions matter.</p>
+                    <a href="https://wa.me/254732775092?text=Hi!%20I'm%20interested%20in%20a%20FREE%20QUOTE%20for%20Office%20Cleaning." class="quote-btn" target="_blank">Get a Free Quote</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-couch"></i></div>
+                    <h3>Carpet & Upholstery</h3>
+                    <p>Deep steam cleaning that revives your carpets, sofas, and curtains, removing deep-seated dirt and allergens.</p>
+                    <a href="https://wa.me/254732775092?text=Hi!%20I'm%20interested%20in%20a%20FREE%20QUOTE%20for%20Carpet%20Cleaning." class="quote-btn" target="_blank">Get a Free Quote</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-tint"></i></div>
+                    <h3>Water Tank Cleaning</h3>
+                    <p>Essential sanitization and sediment removal for your water storage, ensuring safe and clean water for your family.</p>
+                    <a href="https://wa.me/254732775092?text=Hi!%20I'm%20interested%20in%20a%20FREE%20QUOTE%20for%20Water%20Tank%20Cleaning." class="quote-btn" target="_blank">Get a Free Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-title">
+                <h2>How It Works</h2>
+                <p>Getting your space cleaned is simple</p>
+            </div>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Get a Free Quote</h3>
+                    <p>Message us on WhatsApp for a fast, personalized, and free quote tailored to your needs.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>We Confirm & Clean</h3>
+                    <p>We agree on a time and our professional team arrives with all equipment.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>You Pay via M-Pesa</h3>
+                    <p>Pay securely to our Till Number <strong>6886296</strong> after you're satisfied with the service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Hear From Our Happy Clients</h2>
+                <p>We don't just clean, we deliver satisfaction.</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Carl's team did an amazing job on my 3BDR apartment in Greatwall. The windows haven't been this clear since I moved in! They were professional and punctual. Highly recommend!"</p>
+                    <div class="client">- Jane M., Greatwall Gardens</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"I run a small office in Athi River. Their commercial cleaning package is worth every shilling. My staff comes in to a fresh, clean environment every Monday morning. Reliable service."</p>
+                    <div class="client">- David K., Office Manager</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lead Magnet -->
+    <section class="lead-magnet">
+        <div class="container">
+            <h3>Download Our Free Guide:</h3>
+            <h2>"5 Secrets to a Spotless Home with Half the Effort"</h2>
+            <p>Learn professional cleaning tips and tricks used by experts. Delivered instantly to your WhatsApp.</p>
+            <br>
+            <a href="https://wa.me/254732775092?text=Hi!%20Please%20send%20me%20the%20FREE%20Cleaning%20Guide." class="btn" target="_blank">Get My Free Guide via WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Carl's Cleaning Services</h3>
+                    <p>Your trusted cleaning partner in Athi River and Greatwall Gardens.</p>
+                </div>
+                <div class="footer-contact">
+                    <h3>Contact Us</h3>
+                    <a href="tel:+254701602769"><i class="fas fa-phone"></i> 0701 602 769</a>
+                    <a href="tel:+254732775092"><i class="fas fa-phone"></i> 0732 775 092</a>
+                    <a href="https://wa.me/254732775092" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp Business</a>
+                    <a href="mailto:kithinjicarl15@gmail.com"><i class="fas fa-envelope"></i> kithinjicarl15@gmail.com</a>
+                </div>
+                <div class="footer-payment">
+                    <h3>Make a Payment</h3>
+                    <p><i class="fas fa-money-bill-wave"></i> M-Pesa Till Number:</p>
+                    <p><strong>6886296</strong></p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 Carl's Cleaning Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
